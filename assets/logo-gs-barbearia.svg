@@ -1,0 +1,47 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fundo circular -->
+  <circle cx="100" cy="100" r="95" fill="#0a0e1a" stroke="#D4AF37" stroke-width="3"/>
+  
+  <!-- Círculo interno dourado -->
+  <circle cx="100" cy="100" r="85" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.3"/>
+  
+  <!-- Pole de barbearia (listras) - topo -->
+  <rect x="85" y="30" width="30" height="8" fill="#D4AF37" rx="2"/>
+  
+  <!-- Listras decorativas -->
+  <rect x="70" y="42" width="10" height="3" fill="#D4AF37" opacity="0.6"/>
+  <rect x="120" y="42" width="10" height="3" fill="#D4AF37" opacity="0.6"/>
+  
+  <!-- Tesoura estilizada - esquerda -->
+  <g transform="translate(50, 85) rotate(-20)">
+    <ellipse cx="0" cy="0" rx="8" ry="12" fill="none" stroke="#D4AF37" stroke-width="2"/>
+    <line x1="0" y1="0" x2="15" y2="25" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Tesoura estilizada - direita -->
+  <g transform="translate(150, 85) rotate(20)">
+    <ellipse cx="0" cy="0" rx="8" ry="12" fill="none" stroke="#D4AF37" stroke-width="2"/>
+    <line x1="0" y1="0" x2="-15" y2="25" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Letras GS -->
+  <text x="100" y="110" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#D4AF37" text-anchor="middle" letter-spacing="2">GS</text>
+  
+  <!-- Linha decorativa inferior -->
+  <line x1="60" y1="130" x2="140" y2="130" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Texto "BARBEARIA" -->
+  <text x="100" y="150" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#D4AF37" text-anchor="middle" letter-spacing="3">BARBEARIA</text>
+  
+  <!-- Navalha decorativa -->
+  <g transform="translate(100, 165)">
+    <path d="M -20,0 L -5,0 L 0,3 L 5,0 L 20,0" fill="none" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="2" fill="#D4AF37"/>
+  </g>
+  
+  <!-- Estrelas decorativas -->
+  <circle cx="40" cy="60" r="1.5" fill="#D4AF37" opacity="0.7"/>
+  <circle cx="160" cy="60" r="1.5" fill="#D4AF37" opacity="0.7"/>
+  <circle cx="35" cy="140" r="1.5" fill="#D4AF37" opacity="0.7"/>
+  <circle cx="165" cy="140" r="1.5" fill="#D4AF37" opacity="0.7"/>
+</svg>
